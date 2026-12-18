@@ -14,7 +14,7 @@ I work at the intersection of product strategy, P&L ownership, and hands-on engi
 | Project | What It Solves | Stack |
 | --- | --- | --- |
 | [**founder-copilot**](https://github.com/Abylaiski/founder-copilot) | Executive AI Copilot & Fractional Operating System for founders, PMs, and engineering leaders (unit economics, Monte Carlo TAM/SAM/SOM, cohort retention, decision frameworks). | Python, AI Agents, Skills |
-| [**windows-desktop-mcp**](https://github.com/Abylaiski/windows-desktop-mcp) | Local Windows desktop control MCP server & Antigravity plugin with cached UIA, scan-code input, batched actions, and click-through overlay. | Python, Win32, UIA, MCP |
+| [**wdesk**](https://github.com/Abylaiski/wdesk) | Native Windows 10/11 computer-use agent, MCP server & fast CLI (`wdesk`) with cached UIA, local Windows OCR, scan-code input, visual annotations, and Esc kill-switch. | Python, Win32, UIA, OCR, MCP, CLI |
 | [**kaspi-merchant-fastapi**](https://github.com/Abylaiski/kaspi-merchant-fastapi) | Async FastAPI service & Python SDK for Kaspi.kz Merchant API v2, XML price feeds, Smart POS, and Kaspi Pay clearing reconciliation. | Python, FastAPI, Fintech |
 | [**kaspi-architecture-lab**](https://github.com/Abylaiski/kaspi-architecture-lab) | Interactive system architecture & service blueprints for Kaspi.kz Merchant and Yandex Eats integrations ([Live Demo](https://abylaiski.github.io/kaspi-architecture-lab/)). | HTML, Architecture |
 | [**tg-simplescoring-bot**](https://github.com/Abylaiski/tg-simplescoring-bot) | Automated borrower credit scoring Telegram bot with KYC document validation and face verification. | Python, PostgreSQL, Redis, CV |
