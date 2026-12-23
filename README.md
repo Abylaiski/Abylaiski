@@ -13,7 +13,7 @@ I work at the intersection of product strategy, P&L ownership, and hands-on syst
 
 | Project | What It Solves | Stack |
 | --- | --- | --- |
-| [**ViceMind**](https://github.com/Abylaiski/ViceMind) | Local-first RU+EN AI mod engine for GTA VI ([VODKA](https://github.com/skuza-oss/vodka) / [VISE](https://github.com/letilav0/VISE)): 47 voice-controlled RAGE 9 actions, uncensored live NPCs & companions, VCPD police radio DSP, AI Director, and zero-shot XTTS-v2 voice cloning. | Rust, Luau, Python, Ollama, XTTS-v2 |
+| [**ViceMind**](https://github.com/Abylaiski/ViceMind) | Local-first RU+EN AI mod engine for [VISE v0.9.8](https://github.com/letilav0/VISE) (RAGE 9): 4-man bodyguard squad AI, playable contracts, autopilot, 55 voice actions (BuckMe bank, EMP, riot), VCPD radio DSP, and zero-shot XTTS-v2 voice cloning. | Rust, Luau, Python, Ollama, XTTS-v2 |
 | [**founder-copilot**](https://github.com/Abylaiski/founder-copilot) | Executive AI Copilot & Fractional C-Suite OS for founders, PMs, and engineering leaders (21 Python stdlib tools: Monte Carlo TAM/SAM/SOM, cohort retention, unit economics, anti-slop & decision gates). | Python, AI Agents, Skills |
 | [**wdesk**](https://github.com/Abylaiski/wdesk) | Native Windows 10/11 computer-use agent, MCP server & fast CLI (`wdesk`) with cached UIA, local Windows OCR, scan-code input, visual annotations, and Esc kill-switch. | Python, Win32, UIA, OCR, MCP, CLI |
 | [**kaspi-merchant-fastapi**](https://github.com/Abylaiski/kaspi-merchant-fastapi) | Async FastAPI service & Python SDK for Kaspi.kz Merchant API v2, XML price feeds, Smart POS, and Kaspi Pay clearing reconciliation. | Python, FastAPI, Fintech |
